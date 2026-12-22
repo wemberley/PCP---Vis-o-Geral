@@ -34041,60 +34041,16 @@ body.modo-espelho #btnVoltarMes{ display:none !important; }
         <p>Status de cada OP programada no calendário — para avisar a logística sobre o que estará finalizado. A OP que aparecer no arquivo de OPs fechadas vira automaticamente <b>Fechada · no estoque</b>.</p></div>
       <div class="panel log-panel">
         <div class="log-top">
-          <div class="log-nav"><button onclick="logMudarMes(-1)">‹</button><b>Dezembro / 2026</b><button onclick="logMudarMes(1)">›</button></div>
+          <div class="log-nav"><button onclick="logMudarMes(-1)">‹</button><b>Janeiro / 2027</b><button onclick="logMudarMes(1)">›</button></div>
           <input type="search" class="log-busca" placeholder="Buscar OP, código ou produto…" value="" oninput="logBuscar(this.value)">
           <button class="log-btn" onclick="logCopiarAviso()">📋 Mensagens CD / Produção</button>
         </div>
-        <div class="log-uns"><span>Unidade:</span><button class="on" onclick="logUnidade('todas')">Todas as unidades · 29</button><button class="" onclick="logUnidade('Acácias')"><span style="background:#FFD54F"></span>Acácias · 12</button><button class="" onclick="logUnidade('Bananal')"><span style="background:#4285F4"></span>Bananal · 9</button><button class="" onclick="logUnidade('Triunfo')"><span style="background:#119C57"></span>Triunfo · 8</button></div>
-        <div class="log-macro"><div class="lm proc" onclick="logFiltrar('m_proc')"><b>4</b><div><i>Em processo</i><small>fora do estoque</small><div class="lm-det"><span>4 retirada · em transporte</span></div></div></div>
-            <div class="lm est" onclick="logFiltrar('m_est')"><b>25</b><div><i>Fechadas no estoque</i><small>constam no arquivo de OPs fechadas</small><div class="lm-det"><span>25 fechada · no estoque</span></div></div></div></div>
-        <div class="log-chips"><button class="" onclick="logFiltrar('todos')">Todas · 29</button><button class="on" onclick="logFiltrar('m_proc')"><span style="background:#FFE694"></span>⚙ Em processo (fora do estoque) · 4</button><button class="" onclick="logFiltrar('m_est')"><span style="background:#2FBE7B"></span>📦 Fechadas no estoque · 25</button><button class="" onclick="logFiltrar('processo')"><span style="background:#FFE694"></span>Em processo · 0</button><button class="" onclick="logFiltrar('documentacao')"><span style="background:#F59E2B"></span>Finalizando documentação · 0</button><button class="" onclick="logFiltrar('retirada')"><span style="background:#4BE39A"></span>Finalizada para retirada · 0</button><button class="" onclick="logFiltrar('transporte')"><span style="background:#5BA8FF"></span>Retirada · em transporte · 4</button><button class="" onclick="logFiltrar('entregue')"><span style="background:#B98CFF"></span>Entregue · 0</button><button class="" onclick="logFiltrar('finalizados')">✔ Finalizadas · 29</button><button class="" onclick="logFiltrar('naofinalizados')">☐ Não finalizadas · 0</button></div>
+        <div class="log-uns"><span>Unidade:</span><button class="on" onclick="logUnidade('todas')">Todas as unidades · 0</button></div>
+        <div class="log-macro"><div class="lm proc" onclick="logFiltrar('m_proc')"><b>0</b><div><i>Em processo</i><small>fora do estoque</small><div class="lm-det"><span>nenhuma</span></div></div></div>
+            <div class="lm est" onclick="logFiltrar('m_est')"><b>0</b><div><i>Fechadas no estoque</i><small>constam no arquivo de OPs fechadas</small><div class="lm-det"><span>nenhuma</span></div></div></div></div>
+        <div class="log-chips"><button class="" onclick="logFiltrar('todos')">Todas · 0</button><button class="on" onclick="logFiltrar('m_proc')"><span style="background:#FFE694"></span>⚙ Em processo (fora do estoque) · 0</button><button class="" onclick="logFiltrar('m_est')"><span style="background:#2FBE7B"></span>📦 Fechadas no estoque · 0</button><button class="" onclick="logFiltrar('processo')"><span style="background:#FFE694"></span>Em processo · 0</button><button class="" onclick="logFiltrar('documentacao')"><span style="background:#F59E2B"></span>Finalizando documentação · 0</button><button class="" onclick="logFiltrar('retirada')"><span style="background:#4BE39A"></span>Finalizada para retirada · 0</button><button class="" onclick="logFiltrar('transporte')"><span style="background:#5BA8FF"></span>Retirada · em transporte · 0</button><button class="" onclick="logFiltrar('entregue')"><span style="background:#B98CFF"></span>Entregue · 0</button><button class="" onclick="logFiltrar('finalizados')">✔ Finalizadas · 0</button><button class="" onclick="logFiltrar('naofinalizados')">☐ Não finalizadas · 0</button></div>
         <div class="log-tabwrap"><table class="log-tab"><thead><tr><th class="fl">Em processo</th><th class="fl">Finalizada</th><th class="fl">Retirada</th><th class="fl">Entregue</th><th>Situação</th><th>OP</th><th>Cód.</th><th>Produto</th><th>Unidade</th><th>Dias no calendário</th><th>Qtd.</th><th>Etapa</th><th>Observação</th><th>Atualizado</th></tr></thead><tbody>
-        <tr class="fin">
-          <td class="fl"><label class="log-flag proc" title="Em processo"><input type="checkbox" onchange="logFlag('13409','processo',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag" title="Finalizada"><input type="checkbox" onchange="logFlag('13409','finalizada',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag reti" title="Retirada do local (em transporte)"><input type="checkbox" checked="" onchange="logFlag('13409','retirada',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag entr" title="Entregue"><input type="checkbox" onchange="logFlag('13409','entregue',this.checked,false)"><span></span></label></td>
-          <td><span class="log-pill sit-proc">⚙ Em processo</span></td>
-          <td><b>13409</b></td><td>03337</td><td class="produto">Extrato De Própolis Em Pó - Propodry Acqua - 5 Kg</td><td>Triunfo</td>
-          <td>15/12</td><td>20 un.</td>
-          <td><select class="log-sel" style="background:#5BA8FF;color:#fff" onchange="logSet('13409','status',this.value)"><option value="processo">Em processo</option><option value="documentacao">Finalizando documentação</option><option value="retirada">Finalizada para retirada</option><option value="transporte" selected="">Retirada · em transporte</option><option value="entregue">Entregue</option></select>
-            </td>
-          <td><input class="log-obs" value="" placeholder="—" onchange="logSet('13409','obs',this.value)"></td>
-          <td class="log-em">22/12, 11:56</td></tr><tr class="fin">
-          <td class="fl"><label class="log-flag proc" title="Em processo"><input type="checkbox" onchange="logFlag('13474','processo',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag" title="Finalizada"><input type="checkbox" onchange="logFlag('13474','finalizada',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag reti" title="Retirada do local (em transporte)"><input type="checkbox" checked="" onchange="logFlag('13474','retirada',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag entr" title="Entregue"><input type="checkbox" onchange="logFlag('13474','entregue',this.checked,false)"><span></span></label></td>
-          <td><span class="log-pill sit-proc">⚙ Em processo</span></td>
-          <td><b>13474</b></td><td>00923</td><td class="produto">Mel Sachê 40G - Granel</td><td>Acácias</td>
-          <td>16/12</td><td>1.935 un.</td>
-          <td><select class="log-sel" style="background:#5BA8FF;color:#fff" onchange="logSet('13474','status',this.value)"><option value="processo">Em processo</option><option value="documentacao">Finalizando documentação</option><option value="retirada">Finalizada para retirada</option><option value="transporte" selected="">Retirada · em transporte</option><option value="entregue">Entregue</option></select>
-            </td>
-          <td><input class="log-obs" value="" placeholder="—" onchange="logSet('13474','obs',this.value)"></td>
-          <td class="log-em">22/12, 11:56</td></tr><tr class="fin">
-          <td class="fl"><label class="log-flag proc" title="Em processo"><input type="checkbox" onchange="logFlag('13475','processo',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag" title="Finalizada"><input type="checkbox" onchange="logFlag('13475','finalizada',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag reti" title="Retirada do local (em transporte)"><input type="checkbox" checked="" onchange="logFlag('13475','retirada',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag entr" title="Entregue"><input type="checkbox" onchange="logFlag('13475','entregue',this.checked,false)"><span></span></label></td>
-          <td><span class="log-pill sit-proc">⚙ Em processo</span></td>
-          <td><b>13475</b></td><td>00922</td><td class="produto">Mel Sachê 900G - Granel</td><td>Acácias</td>
-          <td>16/12</td><td>2.250 un.</td>
-          <td><select class="log-sel" style="background:#5BA8FF;color:#fff" onchange="logSet('13475','status',this.value)"><option value="processo">Em processo</option><option value="documentacao">Finalizando documentação</option><option value="retirada">Finalizada para retirada</option><option value="transporte" selected="">Retirada · em transporte</option><option value="entregue">Entregue</option></select>
-            </td>
-          <td><input class="log-obs" value="" placeholder="—" onchange="logSet('13475','obs',this.value)"></td>
-          <td class="log-em">22/12, 11:56</td></tr><tr class="fin">
-          <td class="fl"><label class="log-flag proc" title="Em processo"><input type="checkbox" onchange="logFlag('13476','processo',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag" title="Finalizada"><input type="checkbox" onchange="logFlag('13476','finalizada',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag reti" title="Retirada do local (em transporte)"><input type="checkbox" checked="" onchange="logFlag('13476','retirada',this.checked,false)"><span></span></label></td>
-          <td class="fl"><label class="log-flag entr" title="Entregue"><input type="checkbox" onchange="logFlag('13476','entregue',this.checked,false)"><span></span></label></td>
-          <td><span class="log-pill sit-proc">⚙ Em processo</span></td>
-          <td><b>13476</b></td><td>01189</td><td class="produto">Honey Stick Sachê 500 G - Granel</td><td>Acácias</td>
-          <td>16/12</td><td>1.000 un.</td>
-          <td><select class="log-sel" style="background:#5BA8FF;color:#fff" onchange="logSet('13476','status',this.value)"><option value="processo">Em processo</option><option value="documentacao">Finalizando documentação</option><option value="retirada">Finalizada para retirada</option><option value="transporte" selected="">Retirada · em transporte</option><option value="entregue">Entregue</option></select>
-            </td>
-          <td><input class="log-obs" value="" placeholder="—" onchange="logSet('13476','obs',this.value)"></td>
-          <td class="log-em">22/12, 11:56</td></tr>
+        <tr><td colspan="14" style="text-align:center;padding:22px;opacity:.75">Nenhuma OP neste filtro em Janeiro/2027.</td></tr>
         </tbody></table></div>
         <div class="log-nota">Só entram OPs com número no calendário (campo OP ou "OP 13xxx" na operação). Status e marcações são manuais e ficam salvos junto com o planejamento.</div>
       </div></div>
